@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class GarbageBillingApp {
+public class GarageBillingApp {
     public static void main(String[] args) {
         GarageServices garageServices = new GarageServices();
         Scanner sc = new Scanner(System.in);
