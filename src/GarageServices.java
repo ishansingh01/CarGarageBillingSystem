@@ -3,7 +3,6 @@ import java.util.*;
 public class GarageServices {
 
     private Map<String, Customer> customersMap;
-
     private List<Service> availableService;
 
     public GarageServices() {
